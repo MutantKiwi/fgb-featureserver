@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+
+# Data — FGBs are fetched from the bucket, never committed
+*.fgb
+*.fgb.tmp
+
+# Local env / editor
+.env
+.vscode/
+.idea/
